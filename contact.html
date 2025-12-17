@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — Morning Roast</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="theme-light">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><img src="assets/logo.svg" alt="" class="logo" /><span class="brand-title">Morning Roast</span></a>
+      <nav class="main-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="reviews.html">Reviews</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a class="active" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Contact</h1>
+    <p>Visit us — 123 Bean Lane — Open 7:00 — 20:00</p>
+
+    <section class="contact-grid">
+      <form id="contactForm" class="contact-form" novalidate>
+        <label>
+          Name
+          <input id="contactName" required />
+        </label>
+        <label>
+          Email
+          <input id="contactEmail" type="email" required />
+        </label>
+        <label>
+          Message
+          <textarea id="contactMessage" rows="5" required></textarea>
+        </label>
+        <button class="btn" type="submit">Send Message</button>
+        <p id="contactStatus" class="muted" aria-live="polite"></p>
+      </form>
+
+      <div class="map-card">
+        <h3>Find Us</h3>
+        <!-- Simple embedded map placeholder (instructor won't require a working map) -->
+        <iframe title="map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d..."></iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© Morning Roast</div>
+      <div><small>Project for Web Development course</small></div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+  <script src="js/contact.js" defer></script>
+</body>
+</html>

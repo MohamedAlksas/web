@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Menu — Morning Roast</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="theme-light">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><img src="assets/logo.svg" alt="" class="logo" /><span class="brand-title">Morning Roast</span></a>
+      <nav class="main-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a class="active" href="menu.html">Menu</a></li>
+          <li><a href="reviews.html">Reviews</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button id="darkModeToggle2" class="btn btn-ghost">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section>
+      <h1>Our Menu</h1>
+      <p class="muted">Data fetched live from an external API (course requirement).</p>
+
+      <div class="menu-controls">
+        <label>Filter:
+          <select id="filterSelect" aria-label="Filter drinks">
+            <option value="all">All</option>
+            <option value="hot">Hot</option>
+            <option value="iced">Iced</option>
+            <option value="seasonal">Seasonal</option>
+          </select>
+        </label>
+
+        <div class="search-wrap">
+          <input id="searchInput" placeholder="Search drinks..." aria-label="Search drinks" />
+        </div>
+      </div>
+
+      <div id="menuGrid" class="grid grid-3">
+        <!-- JS inserts menu items -->
+      </div>
+    </section>
+
+    <aside class="cart-aside" aria-labelledby="cartHeading">
+      <h2 id="cartHeading">Favorites</h2>
+      <ul id="favoritesList" class="favorites-list">
+        <li class="muted">No favorites yet — add a drink ❤️</li>
+      </ul>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© Morning Roast</div>
+      <div><small>Project for Web Development course</small></div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+  <script src="js/menu.js" defer></script>
+</body>
+</html>

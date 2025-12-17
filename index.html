@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Morning Roast — Fresh Coffee</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <meta name="description" content="Morning Roast — freshly brewed coffee & cozy vibes. Browse menu, read reviews and contact us." />
+</head>
+<body class="theme-light">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/logo.svg" alt="Morning Roast logo" class="logo" />
+        <span class="brand-title">Morning Roast</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary">
+        <button id="navToggle" class="nav-toggle" aria-expanded="false" aria-controls="navList">☰</button>
+        <ul id="navList" class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="reviews.html">Reviews</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button id="darkModeToggle" class="btn btn-ghost" aria-pressed="false">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <h1>FRESH COFFEE <span class="accent">IN THE MORNING</span></h1>
+        <p class="lead">Small-batch roasted. Ethically sourced. Brewed with care.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary" href="menu.html">See Menu</a>
+          <a class="btn btn-outline" href="contact.html">Visit Us</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="features container">
+      <article class="feature">
+        <h3>Our Coffee</h3>
+        <p>Single origin beans, roasted weekly. Seasonal specials available.</p>
+      </article>
+      <article class="feature">
+        <h3>Cozy Space</h3>
+        <p>Comfortable seats, free Wi-Fi, and outlets at every table.</p>
+      </article>
+      <article class="feature">
+        <h3>Order Ahead</h3>
+        <p>Quick pickup options and a favorites list so your drink is ready when you arrive.</p>
+      </article>
+    </section>
+
+    <section class="products-preview container" aria-labelledby="previewHeading">
+      <h2 id="previewHeading">Popular Drinks</h2>
+      <div id="previewGrid" class="grid grid-3">
+        <!-- JS will insert 3 popular items from the API here -->
+      </div>
+      <div class="center"><a class="btn" href="menu.html">View Full Menu</a></div>
+    </section>
+
+    <section class="reviews-preview container">
+      <h2>What Customers Say</h2>
+      <div id="reviewsPreview" class="reviews-carousel">
+        <!-- JS inserts 3 reviews -->
+      </div>
+      <div class="center"><a class="btn btn-outline" href="reviews.html">See All Reviews</a></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Morning Roast</strong><br />
+        123 Bean Lane — City, Country<br />
+        Open: 7:00 — 20:00
+      </div>
+      <div>
+        <small>Built for CS assignment • HTML / CSS / JS • No framework</small>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+  <script src="js/menu.js" defer></script>
+  <script src="js/reviews.js" defer></script>
+</body>
+</html>
